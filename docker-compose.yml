@@ -1,6 +1,6 @@
 services:
   app:
-    image: srubyy/webapp:latest
+    image: srutibaliga/webapp:latest
     container_name: webapp
     ports:
       - "8080:80"
