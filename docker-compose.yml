@@ -1,6 +1,6 @@
 services:
   app:
-    image: <your-docker-username>/webapp:latest
+    image: srubyy/webapp:latest
     container_name: webapp
     ports:
       - "8080:80"
